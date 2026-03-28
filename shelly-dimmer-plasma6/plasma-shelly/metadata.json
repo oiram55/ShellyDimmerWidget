@@ -1,0 +1,19 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "Custom"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Shelly Dimmer Steuerung mit Slider",
+        "Icon": "light-on",
+        "Id": "org.kde.plasma.shellydimmer",
+        "License": "GPL-2.0+",
+        "Name": "Shelly Dimmer",
+        "Version": "1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
